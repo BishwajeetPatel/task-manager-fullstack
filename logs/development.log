@@ -1,0 +1,8 @@
+[2025-11-06 20:40:00] Server started on port 5000
+[2025-11-06 20:40:01] MongoDB Connected: cluster0.vrp0vt5.mongodb.net
+[2025-11-06 20:41:15] POST /api/auth/register - 201 - User registered successfully
+[2025-11-06 20:42:20] POST /api/auth/login - 200 - Login successful
+[2025-11-06 20:43:45] GET /api/tasks - 200 - Retrieved 5 tasks
+[2025-11-06 20:45:10] POST /api/tasks - 201 - Task created
+[2025-11-06 20:46:30] PUT /api/tasks/65abc123 - 200 - Task updated
+[2025-11-06 20:47:15] DELETE /api/tasks/65abc456 - 200 - Task deleted

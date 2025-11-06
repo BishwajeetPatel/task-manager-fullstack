@@ -1,0 +1,11 @@
+[2025-11-06 20:40:00] ✓ User registration with valid data
+[2025-11-06 20:40:05] ✓ User registration with duplicate email - rejected
+[2025-11-06 20:40:10] ✓ Login with valid credentials
+[2025-11-06 20:40:15] ✓ Login with invalid credentials - rejected
+[2025-11-06 20:40:20] ✓ Access protected route with valid token
+[2025-11-06 20:40:25] ✓ Access protected route without token - rejected
+[2025-11-06 20:40:30] ✓ Create task with valid data
+[2025-11-06 20:40:35] ✓ Create task with invalid data - validation error
+[2025-11-06 20:40:40] ✓ Update task - success
+[2025-11-06 20:40:45] ✓ Delete task - success
+[2025-11-06 20:40:50] ✓ Search and filter functionality - working
